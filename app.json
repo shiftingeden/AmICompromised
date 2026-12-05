@@ -54,7 +54,7 @@
     "name": "Am I Compromised?",
     "subtitle": "Check for known spyware traces",
     "keywords": "stalkerware,hacked,security,privacy,sysdiagnose,malware,scanner,lockdown,infected,surveillance",
-    "promo": "Free spyware check for iPhone and Mac. Scans your logs and backups for known traces of mercenary spyware and stalkerware, using public lists from security researchers.",
+    "promo": "Free spyware check for iPhone. Scans your logs for known traces of mercenary spyware and stalkerware, using public lists from security researchers.",
     "description_file": "AppStore/description.txt",
     "review_notes_file": "AppStore/review-notes.txt",
     "support_url": "https://shiftingeden.github.io/AmICompromised/support.html",

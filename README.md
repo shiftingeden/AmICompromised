@@ -166,6 +166,12 @@ Future ideas (more free sources: malicious sites, stalkerware, trackers, Mac mal
       largest Dynamic Type.
 - [ ] Mac: click through both builds; Full build Back Up and Scan with a real
       encrypted backup.
+- [ ] **Staged release (decided 2026-12-05): iPhone first, Mac later.** The Mac
+      backup scan needs proper testing first. In App Store Connect submit only
+      the iOS version; leave the macOS version unsubmitted. The iPhone app's
+      Mac row is commented out in HomeView.swift, and the Mac lines were
+      removed from AppStore/ and marked "coming soon" in docs/. Restore them
+      for the Mac release.
 - [ ] Then **Add for Review** on iOS and macOS (one submission, one app at a
       time per the checklist). Tips go in with the version.
 - [ ] Optional: China mainland may need an ICP filing; untick it in
