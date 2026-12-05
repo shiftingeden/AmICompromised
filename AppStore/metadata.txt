@@ -1,6 +1,6 @@
 Name (30): Am I Compromised?
 Subtitle (30): Check for known spyware traces
-Promotional text (170): Free spyware check for iPhone and Mac. Scans your logs and backups for known traces of mercenary spyware and stalkerware, using public lists from security researchers.
+Promotional text (170): Free spyware check for iPhone. Scans your logs for known traces of mercenary spyware and stalkerware, using public lists from security researchers.
 Keywords (100): stalkerware,hacked,security,privacy,sysdiagnose,malware,scanner,lockdown,infected,surveillance
 Category: Utilities (secondary: none)
 Age rating: 4+ (no objectionable content). Answer "No" to everything except "Unrestricted web access": No.
