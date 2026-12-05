@@ -43,12 +43,14 @@ struct HomeView: View {
                     }
                 }
 
-                Section("Thorough Scan") {
-                    NavigationLink(value: Screen.mac) {
-                        StatusRow(status: .info, title: "Deep scan on a Mac",
-                                  detail: "Use this app on a Mac to scan a full backup of your iPhone.")
-                    }
-                }
+                // Staged release: the Mac backup scan ships later. Restore this
+                // section (and the Mac lines in AppStore/ and docs/) when it does.
+                // Section("Thorough Scan") {
+                //     NavigationLink(value: Screen.mac) {
+                //         StatusRow(status: .info, title: "Deep scan on a Mac",
+                //                   detail: "Use this app on a Mac to scan a full backup of your iPhone.")
+                //     }
+                // }
 
                 Section {
                     NavigationLink(value: Screen.support) {
